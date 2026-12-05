@@ -1,0 +1,53 @@
+﻿<html>
+    <head>
+        <title>{{page_title}}</title>
+        <meta charset="UTF-8">
+
+        <style>
+           [[style]]
+        </style>
+    </head>
+    <body dir="rtl">
+        <table>
+            <caption>
+                <div class="page-title" colspan="5">{{page_title}}</td>
+                <div class="page-subtitle" colspan="5">{{page_subtitle}}</td>
+            </caption>
+        
+            <tbody>
+                <tr>
+                    <th width="80">ردیف</td>
+                    <th>کارمند</td>
+                    <th>نوع درآمد</td>
+                    <th width="60">درصد</td>
+                    <th width="100">مبلغ [{{ currency }}]</td>
+                    <th width="100">تاریخ</td>
+                </tr>
+
+
+                {{ for item in items }}
+                <tr>
+                    <td>{{ item.id }}</td>
+                    <td>{{ item.teammate_name }}</td>
+                    <td>{{ item.income_type_label }}</td>
+                    <td>{{ item.percent }}</td>
+                    <td>{{ item.amount_format }}</td>
+                    <td>{{ item.income_date_format }}</td>
+                </tr>
+                {{ end }}
+
+                <tr>
+                    <td>جمع کل</td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td>{{ label_final_amount }}</td>
+                    <td></td>
+                </tr>
+
+            </tbody>
+        </table>
+        
+      
+    </body>
+</html>

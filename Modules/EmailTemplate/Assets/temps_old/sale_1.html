@@ -1,0 +1,645 @@
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <style>
+
+            html, body 
+            {
+                padding: 0;
+                margin: 0
+            }
+
+
+            .text-left {
+              text-align: left !important;
+            }
+
+            .text-right {
+              text-align: right !important;
+            }
+
+            .text-center {
+              text-align: center !important;
+            }
+
+            table {
+                border-collapse: collapse;
+                width: 100%;
+            }
+
+            * {
+                font-family: vazirmatn;
+                font-size: 15px;
+                margin: 0
+            }
+
+            small {
+                font-size: 13px;
+            }
+
+            .top-content {
+                vertical-align: top;
+            }
+
+            .h-page-full {
+                min-height: 96%
+            }
+
+            .h-5 {
+                height: 5px
+            }
+
+            .h-10 {
+                height: 10px
+            }
+
+            .h-20 {
+                height: 20px
+            }
+
+            .h-30 {
+                height: 30px
+            }
+
+            .p-5 {
+                padding: 5px;
+            }
+
+            .p-10 {
+                padding: 10px;
+            }
+
+            .mb-5 {
+                margin-bottom: 5px
+            }
+
+            .mb-10 {
+                margin-bottom: 10px
+            }
+
+            .table-border {
+                width: 100%;
+                border: #000 2px solid;
+                border-collapse: collapse;
+                border-spacing: 2px;
+            }
+
+            .table-border caption {
+                padding-bottom: 10px;
+            }
+
+                .table-border .td-border {
+                    border: #000 2px solid;
+                }
+
+                .table-border .td-border-right {
+                    border-right: #000 2px solid;
+                }
+
+                .table-border .td-border-left {
+                    border-left: #000 2px solid;
+                }
+
+                .table-border .td-border-right-left {
+                    border-left: #000 2px solid;
+                    border-right: #000 2px solid;
+                }
+            .td-border-bottom {
+                border-bottom: #000 2px solid;
+            }
+
+            .key-value-value {
+                text-align: left;
+            }
+
+            .td-size-11 *{
+                font-size: 13px
+            }
+        </style>
+    </head>
+    <body dir="rtl" class="p-5">
+
+        <table class="table-border h-page-full">
+            <tr>
+                <td class="td-border">
+                    <div class="text-center p-5" contenteditable="true">
+                        <div>به نام خدا</div>
+                        <div>(ای کسانیکه ایمان اورده اید به عهد و پیمان که می بندید وفا کنید)</div>
+                    </div>
+                </td>
+            </tr>
+
+            <tr>
+                <td class="td-border">
+                    <table>
+                        <tr>
+                            <td width="30%">
+                                <div class="text-center p-5" contenteditable="true">
+                                    <div>اتاق اصناف ایران</div>
+                                    <div>کارگروه اجرای املاک و مستغلات</div>
+                                </div>
+                            </td>
+                            <td class="td-border-right-left p-5" contenteditable="true">
+                                <div class="text-center">
+                                    <img src="{{logo_url}}" width="100">
+                                </div>
+                            </td>
+                            <td width="30%" class="p-5">
+                                <div class="text-center" contenteditable="true">
+                                    <div>وزارت صنعت معدن و تجارت</div>
+                                    <div>هیات عالی نظارت</div>
+                                </div>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+
+            <tr>
+                <td class="td-border">
+                    <table>
+                        <tr>
+                            <td width="30%" class="p-5">
+                                <div class="key-value-items">
+                                    <table class="key-value">
+                                        <tr>
+                                            <td class="key-value-label">
+                                                <div contenteditable="true">شناسه صنفی:</div>
+                                            </td>
+                                            <td class="key-value-value">
+                                                <div contenteditable="true">{{trade_id}}</div>
+                                            </td>
+                                        </tr>
+                                    </table>
+
+                                    <table class="key-value">
+                                        <tr>
+                                            <td class="key-value-label">
+                                                <div contenteditable="true">شناسه مشاوراملاک:</div>
+                                            </td>
+                                            <td class="key-value-value">
+                                                <div contenteditable="true">{{id_real_estate_agent}}</div>
+                                            </td>
+                                        </tr>
+                                    </table>
+
+                                    <table class="key-value">
+                                        <tr>
+                                            <td class="key-value-label">
+                                                <div contenteditable="true">سریال هولوگرام:</div>
+                                            </td>
+                                            <td class="key-value-value">
+                                                <div contenteditable="true">{{hologram_series}}</div>
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </div>
+                            </td>
+
+                            <td class="td-border-right-left p-5">
+                                <div class="text-center" contenteditable="true">
+                                    <div>سامانه ثبت معاملات امکلاک و مستغلات کشور</div>
+                                    <div>مبایعه نامه</div>
+                                </div>
+                            </td>
+
+                            <td width="30%" class="p-5">
+                                <div class="key-value-items">
+                                    <table class="key-value">
+                                        <tr>
+                                            <td class="key-value-label">
+                                                <div contenteditable="true">تاریخ ثبت قرارداد:</div>
+                                            </td>
+                                            <td class="key-value-value">
+                                                <div contenteditable="true">[[هدر#تاریخ_ثبت_قرارداد#date]]</div>
+                                            </td>
+                                        </tr>
+                                    </table>
+
+                                    <table class="key-value">
+                                        <tr>
+                                            <td class="key-value-label">
+                                                <div contenteditable="true">شماره ثبت قرارداد:</div>
+                                            </td>
+                                            <td class="key-value-value">
+                                                <div contenteditable="true">[[هدر#شماره_ثبت_قرارداد]]</div>
+                                            </td>
+                                        </tr>
+                                    </table>
+
+                                    <table class="key-value">
+                                        <tr>
+                                            <td class="key-value-label">
+                                                <div contenteditable="true">تاریخ عقد قرارداد:</div>
+                                            </td>
+                                            <td class="key-value-value">
+                                                <div contenteditable="true">[[هدر#تاریخ_عقد_قرارداد#date]]</div>
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </div>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+
+            <tr>
+                <td class="p-5">
+                    <table>
+                        <tr>
+                            <td>
+                                <div contenteditable="true">کد رهگیری: {{tracking_code}}</div>
+                            </td>
+                            <td contenteditable="true">
+                                <div contenteditable="true">تاریخ صدور کد رهگیری: {{tracking_code_issue_date}}</div>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+
+            <tr>
+                <td class="p-5 td-border" contenteditable="true">
+                    <h4 contenteditable="true">ماده 1: طرفین قرارداد</h4>
+                </td>
+            </tr>
+
+
+            <tr>
+                <td class="p-10">
+
+                    <h4 class="mb-5" contenteditable="true">فروشنده / فروشندگان</h4>
+
+                    <table class="table-border text-center td-size-11">
+                        <tr>
+                            <td class="td-border">
+                                <div contenteditable="true">نام</div>
+                            </td>
+                            <td class="td-border">
+                                <div contenteditable="true">نام خانوادگی</div>
+                            </td>
+                            <td class="td-border">
+                                <div contenteditable="true">نام پدر</div>
+                            </td>
+                            <td class="td-border">
+                                <div contenteditable="true">ش.ش/ش.کارت اقامت</div>
+                            </td>
+                            <td class="td-border">
+                                <div contenteditable="true">محل صدور</div>
+                            </td>
+                            <td class="td-border">
+                                <div contenteditable="true">کدملی/ش.گذرنامه</div>
+                            </td>
+                            <td class="td-border">
+                                <div contenteditable="true">تلفن</div>
+                            </td>
+                            <td class="td-border">
+                                <div contenteditable="true">آدرس</div>
+                            </td>
+                        </tr>
+
+
+
+                        <!--for seller in sellers forend-->
+                        <tr>
+                            <td class="td-border">
+                                <div contenteditable="true">{{seller.name}}</div>
+                            </td>
+                            <td class="td-border">
+                                <div contenteditable="true">{{seller.family}}</div>
+                            </td>
+                            <td class="td-border">
+                                <div contenteditable="true">{{seller.father}}</div>
+                            </td>
+                            <td class="td-border">
+                                <div contenteditable="true">{{seller.code}}</div>
+                            </td>
+                            <td class="td-border">
+                                <div contenteditable="true">{{seller.place_issue}}</div>
+                            </td>
+                            <td class="td-border">
+                                <div contenteditable="true">{{seller.national_code}}</div>
+                            </td>
+                            <td class="td-border">
+                                <div contenteditable="true">
+                                    <div>{{seller.mobile}}</div>
+                                    <div>{{seller.phone}}</div>
+                                </div>
+                            </td>
+                            <td class="td-border">
+                                <div contenteditable="true">{{seller.address}}</div>
+                            </td>
+                        </tr>
+                        <!--end-->
+
+                    </table>
+
+                    <div class="h-20"></div>
+
+                    <h4 class="mb-5" contenteditable="true">خریدار / خریداران</h4>
+
+                    <table class="table-border text-center td-size-11">
+                        <tr>
+                            <td class="td-border">
+                                <div contenteditable="true">نام</div>
+                            </td>
+                            <td class="td-border">
+                                <div contenteditable="true">نام خانوادگی</div>
+                            </td>
+                            <td class="td-border">
+                                <div contenteditable="true">نام پدر</div>
+                            </td>
+                            <td class="td-border">
+                                <div contenteditable="true">ش.ش/ش.کارت اقامت</div>
+                            </td>
+                            <td class="td-border">
+                                <div contenteditable="true">محل صدور</div>
+                            </td>
+                            <td class="td-border">
+                                <div contenteditable="true">کدملی/ش.گذرنامه</div>
+                            </td>
+                            <td class="td-border">
+                                <div contenteditable="true">تلفن</div>
+                            </td>
+                            <td class="td-border">
+                                <div contenteditable="true">آدرس</div>
+                            </td>
+                        </tr>
+
+
+                        <!--for buyer in buyers forend-->
+                        <tr>
+                            <td class="td-border">
+                                <div contenteditable="true">{{buyer.name}}</div>
+                            </td>
+                            <td class="td-border">
+                                <div contenteditable="true">{{buyer.family}}</div>
+                            </td>
+                            <td class="td-border">
+                                <div contenteditable="true">{{buyer.father}}</div>
+                            </td>
+                            <td class="td-border">
+                                <div contenteditable="true">{{buyer.code}}</div>
+                            </td>
+                            <td class="td-border">
+                                <div contenteditable="true">{{buyer.place_issue}}</div>
+                            </td>
+                            <td class="td-border">
+                                <div contenteditable="true">{{buyer.national_code}}</div>
+                            </td>
+                            <td class="td-border">
+                                <div contenteditable="true">
+                                    <div>{{buyer.mobile}}</div>
+                                    <div>{{buyer.phone}}</div>
+                                </div>
+                            </td>
+                            <td class="td-border">
+                                <div contenteditable="true">{{buyer.address}}</div>
+                            </td>
+                        </tr>
+                        <!--end-->
+
+                    </table>
+                </td>
+            </tr>
+
+            <tr>
+                <td class="td-border">
+                    <table class="text-center">
+                        <tr>
+                            <td>
+                                <div contenteditable="true">
+                                    <span>فروشنده</span>
+
+                                    <!--for seller in sellers forend-->
+                                    <span> - {{seller.name}} {{seller.family}}</span>
+                                    <!--end-->
+                                </div>
+                            </td>
+                            <td>
+                                <div contenteditable="true">
+                                    <span>خریدار</span>
+
+                                    <!--for buyer in buyers forend-->
+                                    <span> - {{buyer.name}} {{buyer.family}}</span>
+                                    <!--end-->
+                                </div>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+
+            <tr>
+                <td>
+                    <table>
+                        <tr>
+                            <td width="50%" class="p-5">
+                                <div contenteditable="true">
+                                    <div>کارشناس حقوقی: [[امضا#کارشناس_حقوقی]]</div>
+                                    <div>شاهد 1: [[امضا#شاهد _1]]</div>
+                                    <div>شاهد 2: [[امضا#شاهد _2]]</div>
+                                </div>
+                            </td>
+
+                            <td class="text-center p-5">
+                                <div contenteditable="true">
+                                    <div>با احراز هویت طرفین قرارداد و مدارک و مستندات مورد معامله تمام مندرج در این قرارداد به تائیدی گواهی اینجانب رسید</div>
+                                    <div>مهر و امضا ____</div>
+                                    <div>تاریخ چاپ: [[امضا#تاریخ_چاپ#date]]</div>
+                                </div>
+                            </td>
+                        </tr>
+                    </table>
+
+                </td>
+            </tr>
+        </table>
+
+        <div style="page-break-before:always">&nbsp;</div>
+
+        <table class="table-border h-page-full">
+
+
+
+            <tr>
+                <td class="p-5 td-border">
+                    <h4 contenteditable="true">ماده 2: موضوع و مشخصات مورد معامله</h4>
+                </td>
+            </tr>
+
+            <tr>
+                <td class="p-5 td-border">
+                    <div contenteditable="true">
+                        عبارت است از انتقال [[ماده_2#دانگ_سند]] دانگ یک [[ماده_2#نوع_دانگ_سند]] دارای پلاک ثبتی شماره [[ماده_2#پلاک_ثبتی]] فرعی از اصلی قطعه [[ماده_2#قطعه]] واقع در بخش [[ماده_2#واقع_در_بخش]] حوزه ثبتی [[ماده_2#حوزه_ثبتی]] به مساحت [[ماده_2#مساحت_(مترمربع)]] مترمربع به انضمام پارکینگ [[ماده_2#وضعیت_پارکینگ]] و انباری [[ماده_2#وضعیت_انباری]] دارای حق اشتراک [[ماده_2#دارای_حق_اشتراک]] به نشانی [[ماده_2#ادرس]]
+                    </div>
+                </td>
+            </tr>
+
+            <tr>
+                <td class="p-5 td-border">
+                    <h4 contenteditable="true">ماده 3: ثمن مورد معامله</h4>
+                </td>
+            </tr>
+
+            <tr>
+                <td class="p-5 td-border">
+                    <div contenteditable="true">
+                        <div>
+                            3-1 ثمن مورد معامله به طور مقطوع [[ماده_3#ثمن_مورد_معامله_به_طور_مقطوع_(ریال)#price]] ریال تعیین گردید.
+                        </div>
+                        <div>
+                            3-2 همزمان با این توافق، مبلغ [[ماده_3#مبلغ_چک_(ریال)#price]] ریال معادل [[ماده_3#مبلغ_چک_(تومان)#price]] تومان نقدا طی چک شماره [[ماده_3#شماره_چک]] شعبه [[ماده_3#شعبه]] به فروشنده پرداخت گردید.باقیمانده ثمن [[ماده_3#باقیمانده_ثمن_(ریال)#price]] ریال در زمان تنظیم سند در دفتراسناد رسمی پرداخت خواهد شد.
+                        </div>
+                    </div>
+                </td>
+            </tr>
+
+            <tr>
+                <td class="p-5 td-border">
+                    <h4 contenteditable="true">ماده 4: شرایط مربوط به تنظیم سند</h4>
+                </td>
+            </tr>
+
+            <tr>
+                <td class="p-5 td-border">
+                    <div contenteditable="true">
+                        <div>
+                            4-1 طرفین متعهد گردیدندجهت تنظیم سند، طبق قرارداد در تاریخ [[ماده_4#تاریخ_رجوع_تنظیم_سند#date]] در دفتر اسناد رسمی شماره [[ماده_4#شماره_دفتر_اسناد_رسمی]] حاضر شوند و فروشنده متعهد گردید سند را به نام خریدار یا هرکسی که خریدار معرفی میکند انتقال دهد.در ضمن، اجرای تعهد به تنظیم سند از جانب فروشنده به نام انتقال گیرنده بعدی، موکول به احراز انتقال از طریق ارائه قرارداد می باشد.در صورت عدم حضور هر یک از طرفین در دفتر اسناد رسمی برای تنظیم سند، گواهی سردفتر مثبت تخلف نامبرده است.عدم ارائه اصول ومستندات از طرف فروشنده و عدم پرداخت ثمن از طریق خریدار، در حکم عدم حضور است.سردفتر در موارد مزبور مجاز به صدور گواهی عدم حضور می باشد.
+                        </div>
+                    </div>
+                </td>
+            </tr>
+
+            <tr>
+                <td class="p-5 td-border">
+                    <h4 contenteditable="true">ماده 5: شرایط تسلیم مورد معامله</h4>
+                </td>
+            </tr>
+
+            <tr>
+                <td class="p-5 td-border top-content">
+                    <div contenteditable="true">
+                        <div>
+                            فروشنده موظف است مورد معامله را در تاریخ [[ماده_5#تاریخ_معامله#date]] با تمام توابع و ملحقات و منضمات آن تسلیم خریدار کند و هرگونه موانع در استیفا و بهره برداری کامل از مورد معامله را برطرف کند.
+                        </div>
+                        <div>
+                            در صورتی که معلوم گردد، مورد معامله در اثر قوه قاهره قابلیت انتقال نداشته و این مورد مربوط به زمان انعقاد مبایعه نامه می باشد، عقد باطل است و فروشنده موظف است ثمن دریافتی را به خریدار مسترد کند.
+                        </div>
+                        <div>
+                            در صورتی که معلوم گردد مورد معامله به هر علتی غیر از عامل قوه قهریه مانند رهن، مصادره،عملیات اجرایی دادگستری و یا اجرای اسناد رسمی، مستحق للغیر و یا غصبی بودن، قانونا قابل انتقال به خریدار نبوده، فروشنده موظف است علاوه بر استرداد ثمن معامله، معادل [[ماده_5#هزینه_خسارت_(ریال)#price]] ریال بعنوان خسارت به خریدار بپردازد.
+                        </div>
+                        <div>
+                            کلیه هزینه های ناشی از تسلیم مورد معامله، بعهده فروشنده است، مگر اینکه بصورت دیگری توافق ظده باشد.
+                        </div>
+                    </div>
+                </td>
+            </tr>
+
+            <tr>
+                <td class="p-5 td-border">
+                    <h4 contenteditable="true">ماده 6: آثار قرارداد</h4>
+                </td>
+            </tr>
+
+            <tr>
+                <td class="p-5 td-border top-content">
+                    <div contenteditable="true">
+                        <div>
+                            6-1 این قرارداد فروشنده را از هرگونه انتقال مورد قرارداد به هر عنوان و به هر دلیل به غیر ازخریدار منع می کند و در صورت تخلف و انتقال به غیر، خریدار حق خواهد داشت درخواست فسخ قرارداد را نموده  و یا با اقامه دعوی ابطال بطرف فروشنده و منتقل الیه، الزام فروشنده را به انتقال مورد معامله بخواهد.
+                        </div>
+                        <div>
+                            6-2 در صورتی که الزام ممکن نباشد، خریدار حق فسخ معامله را دارد و فروشنده موظف است کلیه هزینه هایی را که خریدار متقبل شده بپردازد و معادل [[ماده_6#هزینه‌های_متقبل_(ریال)#price]]  ریال به عنوان خسارت تخلف از عدم انجام تعهد به وی پرداخت کند.
+                        </div>
+                        <div>
+                            6-3 فروشنده متعهد است قبلا و یا حداکثر تا زمان مقرر برای تنظیم سند رسمی، کلیه مجوزها و مدارک لازم از مراجع مختلف در خصوص مورد معامله از قبیل مفاصا حساب شهرداری، مالیاتی و غیره اخذ کند.
+                        </div>
+                        <div>
+                            6-4 فروشنده موظف است کلیه بدهی های احتمالی در خصوص توابع، اعیان، مستحدثات و امکانات موجود در مورد معامله را حداکثر تا زمان تنظیم سند رسمی تسویه نماید.
+                        </div>
+                        <div>
+                            6-5 هزینه های نقل و انتقال اعم از دارایی و عوارض شهرداری بر عهده فروشنده، حق الثبت و حق التحریر برعهده [[ماده_6#هزینه_های_حق_الثبت_و_حق_التحریر_برعهده]] می باشد.
+                        </div>
+                        <div>
+                            6-6 قیمت توافق شده برای معامله در بند 1 ماده3 به هیچ عنوان و به جهت نوسان قیمت مورد معامله قابل تغییر نیست و از این حیث برای فروشنده یا برای خریدار حق ادعایی متصور نیست.
+                        </div>
+                        <div>
+                            6-7 کلیه خیارات از جمله خیار غبن به استثنای خیار تدلیس با توافق طرفین اسقاط گردید.
+                        </div>
+                        <div>
+                            6-8 در صورتی که عدم اجرای تعهد از جانب فروشنده باشد، وی مکلف است به ازای هرروز تاخیر مبلغ [[ماده_6#هزینه_خسارت_هر_روز_تاخیر_فروشنده_(ریال)#price]] ریال به عنوان خسارت تاخیراجرای تعهد به طرف مقابل پرداخت کند.خسارت مذکور علاوه بر انجام تعهد اصلی بوده و با آن قابل جمع است.
+                        </div>
+                        <div>[[ماده_6#توضیحات_اضافه#textarea]]</div>
+                    </div>
+                </td>
+            </tr>
+
+            <tr>
+                <td class="td-border">
+                    <table class="text-center">
+                        <tr>
+                            <td>
+                                <div contenteditable="true">
+                                    <span>فروشنده</span>
+
+                                    <!--for seller in sellers forend-->
+                                    <span> - {{seller.name}} {{seller.family}}</span>
+                                    <!--end-->
+                                </div>
+                            </td>
+                            <td>
+                                <div contenteditable="true">
+                                    <span>خریدار</span>
+
+                                    <!--for buyer in buyers forend-->
+                                    <span> - {{buyer.name}} {{buyer.family}}</span>
+                                    <!--end-->
+                                </div>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+
+            <tr>
+                <td>
+                    <table>
+                        <tr>
+                            <td width="50%" class="p-5">
+                                <div contenteditable="true">
+                                    <div>کارشناس حقوقی: [[امضا#کارشناس_حقوقی]]</div>
+                                    <div>شاهد 1: [[امضا#شاهد _1]]</div>
+                                    <div>شاهد 2: [[امضا#شاهد _2]]</div>
+                                </div>
+                            </td>
+
+                            <td class="text-center p-5">
+                                <div contenteditable="true">
+                                    <div>با احراز هویت طرفین قرارداد و مدارک و مستندات مورد معامله تمام مندرج در این قرارداد به تائیدی گواهی اینجانب رسید</div>
+                                    <div>مهر و امضا ____</div>
+                                    <div>تاریخ چاپ: [[امضا#تاریخ_چاپ#date]]</div>
+                                </div>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+
+
+            <tr>
+                <td class="td-border">
+                    <div class="p-5">
+                        <div contenteditable="true">
+                            <div>آدرس واحد صنفی: {{trade_union_address}}</div>
+                            <div>تلفن: {{union_phone_number}}</div>
+                            <!-- <div class="text-left">بارکد ارسال پیامک جهت استعلام اطلاعات قرارداد</div> -->
+                        </div>
+                    </div>
+                </td>
+            </tr>
+
+        </table>
+
+        </body>
+    </html>

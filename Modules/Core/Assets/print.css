@@ -1,0 +1,41 @@
+﻿* {
+    font-family: vazirmatn;
+    font-size: 13px;
+}
+
+table {
+    width: 100%;
+    border: #dee2e6 1px solid;
+    border-collapse: collapse;
+    border-spacing: 2px;
+    text-align: center;
+}
+
+table caption {
+    padding-bottom: 10px;
+}
+
+table th {
+    background-color: #f5f5f5;
+}
+
+table td, table th {
+    padding: 5px;
+    border: #dee2e6 1px solid;
+}
+
+
+table > :not(caption) > * > * {
+    border: #dee2e6 1px solid;
+}
+
+.page-subtitle {
+    text-align: center;
+    font-weight: normal;
+}
+
+.page-title {
+    font-size: 14px;
+    font-weight: bold;
+    text-align: center;
+}

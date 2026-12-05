@@ -1,0 +1,35 @@
+﻿<html>
+    <head>
+        <title>{{page_title}}</title>
+        <meta charset="UTF-8">
+
+        <style>
+            {{style}}
+        </style>
+    </head>
+    <body dir="rtl">
+        <table>
+            <caption>
+                <div class="page-title" colspan="5">{{page_title}}</td>
+                <div class="page-subtitle" colspan="5">{{page_subtitle}}</td>
+            </caption>
+        
+            <tbody>
+                <tr>
+                    <th width="40">ردیف</td>
+                    <th>شرح</td>
+                    <th width="120">تاریخ</td>
+                    <th width="100">نوع پرداخت</td>
+                    <th width="100">حالت</td>
+                    <th width="120">بدهکار [{{currency}}]</td>
+                    <th width="120">بستانکار [{{currency}}]</td>
+                </tr>
+        
+                {{row_data_table}}
+        
+            </tbody>
+        </table>
+        
+      
+    </body>
+</html>

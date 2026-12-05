@@ -1,0 +1,227 @@
+﻿<html lang="fa" dir="rtl" class="focus-outline-visible"><head>
+    <meta charset="UTF-8">
+    <title>{{page_title}}</title>
+    <style>
+    {{style}}
+
+        body {
+            font-size: 12px;
+            margin: 0;
+            padding: 0;
+            background-color: #f0f0f0;
+        }
+
+        .page {
+            width: 210mm;
+            min-height: 297mm;
+            padding: 10mm;
+            margin: auto;
+            background: white;
+            border: 1px solid #ccc;
+            box-sizing: border-box;
+            position: relative;
+        }
+
+        .border-box {
+            border: 1.5px solid #000;
+            border-radius: 8px;
+            padding: 10px;
+            margin-bottom: 10px;
+        }
+
+        .row {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 8px;
+            align-items: center;
+        }
+
+        .field {
+            display: flex;
+            align-items: center;
+            flex-grow: 1;
+            margin: 0 5px;
+        }
+
+        .label {
+            white-space: nowrap;
+            margin-left: 5px;
+            font-weight: bold;
+        }
+
+        .value {
+            border: 1px solid #333;
+            border-radius: 4px;
+            padding: 4px 15px;
+            flex-grow: 1;
+            text-align: center;
+            min-height: 18px;
+            background: #fff;
+        }
+
+        /* Header Specific */
+        .header-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        /* Checkbox Group */
+        .checkbox-group {
+            display: flex;
+            gap: 5px;
+            border: 1px solid #000;
+            padding: 10px;
+            border-radius: 5px;
+            margin-bottom: 5px;
+            flex-wrap: wrap;
+        }
+
+        .check-item {
+            display: flex;
+            align-items: center;
+            font-size: 11px;
+            min-width: 120px;
+        }
+
+        .check-item:before {
+            content: '✓';
+            width: 18px;
+            height: 18px;
+            border: 1px solid #000;
+            margin-right: 5px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            margin-left: 5px;
+        }
+
+        .box {
+            width: 18px;
+            height: 18px;
+            border: 1px solid #000;
+            margin-right: 5px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+        }
+
+        /* Textarea Area */
+        .description {
+            min-height: 50px;
+            border: 1px solid #000;
+            border-radius: 5px;
+            padding: 10px;
+            margin-top: 10px;
+            position: relative;
+        }
+
+        .description::before {
+            content: "توضیحات: ";
+            font-weight: bold;
+        }
+
+        .footer {
+            margin-top: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+        }
+
+        .price-box {
+            width: 70%;
+            display: flex;
+            flex-wrap: wrap;
+        }
+
+        .logo-area {
+            text-align: center;
+            width: 25%;
+        }
+
+        @media print {
+            body { background: none; padding: 0; }
+            .page { margin: 0; border: none; box-shadow: none; width: auto; min-height: auto }
+            .no-print { display: none; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="page">
+    <div class="row">
+        <div class="field" style="max-width: 30%;">
+            <span class="label">نام صنفی:</span>
+            <div class="value">{{estate_name}}</div>
+        </div>
+        <div class="field" style="max-width: 30%;">
+            <span class="label">تلفن:</span>
+            <div class="value">{{union_phone_number}}</div>
+        </div>
+    </div>
+
+    <div class="border-box">
+        <div class="row">
+            <div class="field"><span class="label">کد ملک:</span> <div class="value">{{code_id}}</div></div>
+            <div class="field"><span class="label">تاریخ چاپ:</span> <div class="value">{{date_print}}</div></div>
+        </div>
+        <div class="row">
+            <div class="field"><span class="label">نوع ملک:</span> <div class="value">{{estate_type}}</div></div>
+            <div class="field"><span class="label">زمان چاپ:</span> <div class="value">{{time_print}}</div></div>
+        </div>
+    </div>
+
+    <div class="border-box">
+        <div class="row">
+            <div class="field"><span class="label">شهر:</span> <div class="value">{{city}}</div></div>
+            <div class="field"><span class="label">منطقه:</span> <div class="value">{{zone}}</div></div>
+        </div>
+        <div class="row">
+            <div class="field"><span class="label">آدرس:</span> <div class="value">{{address}}</div></div>
+        </div>
+    </div>
+
+    <div class="border-box">
+        <div class="row">
+            <div class="field"><span class="label">نوع ساخت:</span> <div class="value">{{estate_condition_building}}</div></div>
+            <div class="field"><span class="label">نوع معامله:</span> <div class="value">{{direction_type_label}}</div></div>
+        </div>
+        <div class="row">
+            <div class="field"><span class="label">زیربنا:</span> <div class="value">{{estate_foundation}}</div></div>
+            <div class="field"><span class="label">سال ساخت:</span> <div class="value">{{estate_age}}</div></div>
+            <div class="field"><span class="label">خواب:</span> <div class="value">{{estate_number_sleeps}}</div></div>
+            <div class="field"><span class="label">موقعیت:</span> <div class="value">{{estate_direction}}</div></div>
+        </div>
+        <div class="row">
+            <div class="field"><span class="label">تعداد طبقات:</span> <div class="value">{{estate_all_floors}}</div></div>
+            <div class="field"><span class="label">تعداد واحد در طبقه:</span> <div class="value">{{estate_number_unit_per_floor}}</div></div>
+            <div class="field"><span class="label">طبقه:</span> <div class="value">{{estate_floor}}</div></div>
+            <div class="field"><span class="label">سند:</span> <div class="value">{{sale_dong_sand}}</div></div>
+        </div>
+    </div>
+
+    <div class="border-box">
+        <div class="row">
+            <div class="field"><span class="label">نما:</span> <div class="value">{{estate_view}}</div></div>
+            <div class="field"><span class="label">کف:</span> <div class="value">{{estate_floor_covering}}</div></div>
+            <div class="field"><span class="label">آشپزخانه:</span> <div class="value">{{estate_kitchen_service}}</div></div>
+            <div class="field"><span class="label">متراژ انباری:</span> <div class="value">{{estate_store_value}}</div></div>
+        </div>
+    </div>
+
+    <div class="checkbox-group">{{mortgagerent_rent_transfer}}</div>
+
+    <div class="checkbox-group">{{features}}</div>
+
+    <div class="description">{{estate_additional_details}}</div>
+
+    <div class="footer">
+        <div class="price-box">{{prices}}</div>
+    </div>
+
+    
+</div>
+
+
+</body></html>

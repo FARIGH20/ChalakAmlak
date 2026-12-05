@@ -1,0 +1,763 @@
+<HEAD>
+    <META charset=UTF-8>
+    <STYLE>
+
+        html, body {
+            padding: 0;
+            margin: 0
+        }
+
+
+        .text-left {
+            text-align: left !important;
+        }
+
+        .text-right {
+            text-align: right !important;
+        }
+
+        .text-center {
+            text-align: center !important;
+        }
+
+        table {
+            border-collapse: collapse;
+            width: 100%;
+        }
+
+        * {
+            font-family: vazirmatn;
+            font-size: 15px;
+            margin: 0
+        }
+
+        small {
+            font-size: 13px;
+        }
+
+        .h-page-full {
+            min-height: 96%
+        }
+
+        .h-5 {
+            height: 5px
+        }
+
+        .h-10 {
+            height: 10px
+        }
+
+        .h-20 {
+            height: 20px
+        }
+
+        .h-30 {
+            height: 30px
+        }
+
+        .p-5 {
+            padding: 5px;
+        }
+
+        .p-10 {
+            padding: 10px;
+        }
+
+        .mb-5 {
+            margin-bottom: 5px
+        }
+
+        .mb-10 {
+            margin-bottom: 10px
+        }
+
+        .table-border {
+            width: 100%;
+            border: #000 2px solid;
+            border-collapse: collapse;
+            border-spacing: 2px;
+        }
+
+            .table-border caption {
+                padding-bottom: 10px;
+            }
+
+            .table-border .td-border {
+                border: #000 2px solid;
+            }
+
+            .table-border .td-border-right {
+                border-right: #000 2px solid;
+            }
+
+            .table-border .td-border-left {
+                border-left: #000 2px solid;
+            }
+
+            .table-border .td-border-right-left {
+                border-left: #000 2px solid;
+                border-right: #000 2px solid;
+            }
+
+        .td-border-bottom {
+            border-bottom: #000 2px solid;
+        }
+
+        .key-value-value {
+            text-align: left;
+        }
+
+        .td-size-11 * {
+            font-size: 13px
+        }
+    </STYLE>
+</HEAD>
+<BODY class=p-5 dir=rtl>
+    <TABLE class="table-border h-page-full">
+        <TBODY>
+            <TR>
+                <TD class=td-border>
+                    <DIV class="text-center p-5" contentEditable=true>
+                        <DIV>به نام خدا</DIV>
+                        <DIV>(ای کسانیکه ایمان اورده اید به عهد و پیمان که می بندید وفا کنید)</DIV>
+                    </DIV>
+                </TD>
+            </TR>
+            <TR>
+                <TD class=td-border>
+                    <TABLE>
+                        <TBODY>
+                            <TR>
+                                <TD width="30%">
+                                    <DIV class="text-center p-5" contentEditable=true>
+                                        <DIV>اتاق اصناف ایران</DIV>
+                                        <DIV>کارگروه اجرای املاک و مستغلات</DIV>
+                                    </DIV>
+                                </TD>
+                                <TD class="td-border-right-left p-5" contentEditable=true>
+                                    <DIV class=text-center><IMG src="{{logo_url}}" width=100> </DIV>
+                                </TD>
+                                <TD class=p-5 width="30%">
+                                    <DIV class=text-center contentEditable=true>
+                                        <DIV>وزارت صنعت معدن و تجارت</DIV>
+                                        <DIV>هیات عالی نظارت</DIV>
+                                    </DIV>
+                                </TD>
+                            </TR>
+                        </TBODY>
+                    </TABLE>
+                </TD>
+            </TR>
+            <TR>
+                <TD class=td-border>
+                    <TABLE>
+                        <TBODY>
+                            <TR>
+                                <TD class=p-5 width="30%">
+                                    <DIV class=key-value-items>
+                                        <TABLE class=key-value>
+                                            <TBODY>
+                                                <TR>
+                                                    <TD class=key-value-label>
+                                                        <DIV contentEditable=true>شناسه صنفی:</DIV>
+                                                    </TD>
+                                                    <TD class=key-value-value>
+                                                        <DIV contentEditable=true>{{trade_id}}</DIV>
+                                                    </TD>
+                                                </TR>
+                                            </TBODY>
+                                        </TABLE>
+                                        <TABLE class=key-value>
+                                            <TBODY>
+                                                <TR>
+                                                    <TD class=key-value-label>
+                                                        <DIV contentEditable=true>شناسه مشاوراملاک:</DIV>
+                                                    </TD>
+                                                    <TD class=key-value-value>
+                                                        <DIV contentEditable=true>{{id_real_estate_agent}}</DIV>
+                                                    </TD>
+                                                </TR>
+                                            </TBODY>
+                                        </TABLE>
+                                        <TABLE class=key-value>
+                                            <TBODY>
+                                                <TR>
+                                                    <TD class=key-value-label>
+                                                        <DIV contentEditable=true>سریال هولوگرام:</DIV>
+                                                    </TD>
+                                                    <TD class=key-value-value>
+                                                        <DIV contentEditable=true>{{hologram_series}}</DIV>
+                                                    </TD>
+                                                </TR>
+                                            </TBODY>
+                                        </TABLE>
+                                    </DIV>
+                                </TD>
+                                <TD class="td-border-right-left p-5">
+                                    <DIV class=text-center contentEditable=true>
+                                        <DIV>سامانه ثبت معاملات امکلاک و مستغلات کشور</DIV>
+                                        <DIV>اجاره نامه</DIV>
+                                    </DIV>
+                                </TD>
+                                <TD class=p-5 width="30%">
+                                    <DIV class=key-value-items>
+                                        <TABLE class=key-value>
+                                            <TBODY>
+                                                <TR>
+                                                    <TD class=key-value-label>
+                                                        <DIV contentEditable=true>تاریخ ثبت قرارداد:</DIV>
+                                                    </TD>
+                                                    <TD class=key-value-value>
+                                                        <DIV contentEditable=true>[[هدر#تاریخ_ثبت_قرارداد#date]]</DIV>
+                                                    </TD>
+                                                </TR>
+                                            </TBODY>
+                                        </TABLE>
+                                        <TABLE class=key-value>
+                                            <TBODY>
+                                                <TR>
+                                                    <TD class=key-value-label>
+                                                        <DIV contentEditable=true>شماره ثبت قرارداد:</DIV>
+                                                    </TD>
+                                                    <TD class=key-value-value>
+                                                        <DIV contentEditable=true>[[هدر#شماره_ثبت_قرارداد]]</DIV>
+                                                    </TD>
+                                                </TR>
+                                            </TBODY>
+                                        </TABLE>
+                                        <TABLE class=key-value>
+                                            <TBODY>
+                                                <TR>
+                                                    <TD class=key-value-label>
+                                                        <DIV contentEditable=true>تاریخ عقد قرارداد:</DIV>
+                                                    </TD>
+                                                    <TD class=key-value-value>
+                                                        <DIV contentEditable=true>[[هدر#تاریخ_عقد_قرارداد#date]]</DIV>
+                                                    </TD>
+                                                </TR>
+                                            </TBODY>
+                                        </TABLE>
+                                    </DIV>
+                                </TD>
+                            </TR>
+                        </TBODY>
+                    </TABLE>
+                </TD>
+            </TR>
+            <TR>
+                <TD class=p-5>
+                    <TABLE>
+                        <TBODY>
+                            <TR>
+                                <TD>
+                                    <DIV contentEditable=true>کد رهگیری: {{tracking_code}}</DIV>
+                                </TD>
+                                <TD contentEditable=true>
+                                    <DIV contentEditable=true>تاریخ صدور کد رهگیری: {{tracking_code_issue_date}}</DIV>
+                                </TD>
+                            </TR>
+                        </TBODY>
+                    </TABLE>
+                </TD>
+            </TR>
+            <TR>
+                <TD class="p-5 td-border" contentEditable=true>
+                    <H4 contentEditable=true>ماده 1: طرفین قرارداد</H4>
+                </TD>
+            </TR>
+            <TR>
+                <TD class=p-10>
+                    <H4 class=mb-5 contentEditable=true>موجر/ موجرین</H4>
+                    <TABLE class="table-border text-center td-size-11">
+                        <TBODY>
+                            <TR>
+                                <TD class=td-border>
+                                    <DIV contentEditable=true>نام</DIV>
+                                </TD>
+                                <TD class=td-border>
+                                    <DIV contentEditable=true>نام خانوادگی</DIV>
+                                </TD>
+                                <TD class=td-border>
+                                    <DIV contentEditable=true>نام پدر</DIV>
+                                </TD>
+                                <TD class=td-border>
+                                    <DIV contentEditable=true>ش.ش/ش.کارت اقامت</DIV>
+                                </TD>
+                                <TD class=td-border>
+                                    <DIV contentEditable=true>محل صدور</DIV>
+                                </TD>
+                                <TD class=td-border>
+                                    <DIV contentEditable=true>کدملی/ش.گذرنامه</DIV>
+                                </TD>
+                                <TD class=td-border>
+                                    <DIV contentEditable=true>تلفن</DIV>
+                                </TD>
+                                <TD class=td-border>
+                                    <DIV contentEditable=true>آدرس</DIV>
+                                </TD>
+                            </TR><!--for lessor in lessors forend-->
+                            <TR>
+                                <TD class=td-border>
+                                    <DIV contentEditable=true>{{lessor.name}}</DIV>
+                                </TD>
+                                <TD class=td-border>
+                                    <DIV contentEditable=true>{{lessor.family}}</DIV>
+                                </TD>
+                                <TD class=td-border>
+                                    <DIV contentEditable=true>{{lessor.father}}</DIV>
+                                </TD>
+                                <TD class=td-border>
+                                    <DIV contentEditable=true>{{lessor.code}}</DIV>
+                                </TD>
+                                <TD class=td-border>
+                                    <DIV contentEditable=true>{{lessor.place_issue}}</DIV>
+                                </TD>
+                                <TD class=td-border>
+                                    <DIV contentEditable=true>{{lessor.national_code}}</DIV>
+                                </TD>
+                                <TD class=td-border>
+                                    <DIV contentEditable=true>
+                                        <DIV>{{lessor.mobile}}</DIV>
+                                        <DIV>{{lessor.phone}}</DIV>
+                                    </DIV>
+                                </TD>
+                                <TD class=td-border>
+                                    <DIV contentEditable=true>{{lessor.address}}</DIV>
+                                </TD>
+                            </TR><!--end-->
+                        </TBODY>
+                    </TABLE>
+                    <DIV class=h-20></DIV>
+                    <H4 class=mb-5 contentEditable=true>مستاجر/مستاجرین</H4>
+                    <TABLE class="table-border text-center td-size-11">
+                        <TBODY>
+                            <TR>
+                                <TD class=td-border>
+                                    <DIV contentEditable=true>نام</DIV>
+                                </TD>
+                                <TD class=td-border>
+                                    <DIV contentEditable=true>نام خانوادگی</DIV>
+                                </TD>
+                                <TD class=td-border>
+                                    <DIV contentEditable=true>نام پدر</DIV>
+                                </TD>
+                                <TD class=td-border>
+                                    <DIV contentEditable=true>ش.ش/ش.کارت اقامت</DIV>
+                                </TD>
+                                <TD class=td-border>
+                                    <DIV contentEditable=true>محل صدور</DIV>
+                                </TD>
+                                <TD class=td-border>
+                                    <DIV contentEditable=true>کدملی/ش.گذرنامه</DIV>
+                                </TD>
+                                <TD class=td-border>
+                                    <DIV contentEditable=true>تلفن</DIV>
+                                </TD>
+                                <TD class=td-border>
+                                    <DIV contentEditable=true>آدرس</DIV>
+                                </TD>
+                            </TR><!--for tenant in tenants forend-->
+                            <TR>
+                                <TD class=td-border>
+                                    <DIV contentEditable=true>{{tenant.name}}</DIV>
+                                </TD>
+                                <TD class=td-border>
+                                    <DIV contentEditable=true>{{tenant.family}}</DIV>
+                                </TD>
+                                <TD class=td-border>
+                                    <DIV contentEditable=true>{{tenant.father}}</DIV>
+                                </TD>
+                                <TD class=td-border>
+                                    <DIV contentEditable=true>{{tenant.code}}</DIV>
+                                </TD>
+                                <TD class=td-border>
+                                    <DIV contentEditable=true>{{tenant.place_issue}}</DIV>
+                                </TD>
+                                <TD class=td-border>
+                                    <DIV contentEditable=true>{{tenant.national_code}}</DIV>
+                                </TD>
+                                <TD class=td-border>
+                                    <DIV contentEditable=true>
+                                        <DIV>{{tenant.mobile}}</DIV>
+                                        <DIV>{{tenant.phone}}</DIV>
+                                    </DIV>
+                                </TD>
+                                <TD class=td-border>
+                                    <DIV contentEditable=true>{{tenant.address}}</DIV>
+                                </TD>
+                            </TR><!--end-->
+                        </TBODY>
+                    </TABLE>
+                </TD>
+            </TR>
+
+            <TR>
+                <TD class=td-border>
+                    <TABLE class=text-center>
+                        <TBODY>
+                            <TR>
+                                <TD>
+                                    <DIV contentEditable=true><SPAN>موجر</SPAN> <!--for lessor in lessors forend--><SPAN>- {{lessor.name}} {{lessor.family}}</SPAN> <!--end--></DIV>
+                                </TD>
+                                <TD>
+                                    <DIV contentEditable=true><SPAN>مستأجر</SPAN> <!--for tenant in tenants forend--><SPAN>- {{tenant.name}} {{tenant.family}}</SPAN> <!--end--></DIV>
+                                </TD>
+                            </TR>
+                        </TBODY>
+                    </TABLE>
+                </TD>
+            </TR>
+            <TR>
+                <TD>
+                    <TABLE>
+                        <TBODY>
+                            <TR>
+                                <TD class=p-5 width="50%">
+                                    <DIV contentEditable=true>
+                                        <DIV>کارشناس حقوقی: [[امضا#کارشناس_حقوقی]]</DIV>
+                                        <DIV>شاهد 1: [[امضا#شاهد _1]]</DIV>
+                                        <DIV>شاهد 2: [[امضا#شاهد _2]]</DIV>
+                                    </DIV>
+                                </TD>
+                                <TD class="text-center p-5">
+                                    <DIV contentEditable=true>
+                                        <DIV>با احراز هویت طرفین قرارداد و مدارک و مستندات مورد معامله تمام مندرج در این قرارداد به تائیدی گواهی اینجانب رسید</DIV>
+                                        <DIV>مهر و امضا ____</DIV>
+                                        <DIV>تاریخ چاپ: [[امضا#تاریخ_چاپ#date]]</DIV>
+                                    </DIV>
+                                </TD>
+                            </TR>
+                        </TBODY>
+                    </TABLE>
+                </TD>
+            </TR>
+        </TBODY>
+    </TABLE>
+    <DIV style="PAGE-BREAK-BEFORE: always">&nbsp;</DIV>
+    <TABLE class="table-border h-page-full">
+        <TBODY>
+
+            <TR>
+                <TD class="p-5 td-border">
+                    <H4 contentEditable=true>ماده 2: موضوع قرارداد</H4>
+                </TD>
+            </TR>
+            <TR>
+                <TD class="p-5 td-border">
+                    <DIV contentEditable=true>عبارتست از تملیک منافع [[ماده_2#دانگ_سند]] دستگاه [[ماده_2#نوع_دانگ_سند]] به آدرس [[ماده_2#ادرس]] دارای پلاک ثبتی شماره [[ماده_2#پلاک_ثبتی]] فرعی از [[ماده_2#پلاک_ثبتی_(فرعی)]] اصلی [[ماده_2#پلاک_ثبتی_(اصلی)]] بخش [[ماده_2#پلاک_ثبتی_(بخش)]] به مساحت [[ماده_2#مساحت_(متر)]] متر مربع دارای سند مالکیت به شماره سریال [[ماده_2#شماره_سریال_سند]] صفحه [[ماده_2#صفحه_شماره_سریال_سند]] دفتر [[ماده_2#دفتر_شماره_سریال_سند]] بنام [[ماده_2#سند_بنام]] مشتمل بر [[ماده_2#تعداد_اتاق]] اتاق خواب با حق استفاده [[ماده_2#وضعیت_برق/آب/گاز]] - [[ماده_2#وضعیت_شوفاژ]] - [[ماده_2#وضعیت_کولر]] - [[ماده_2#وضعیت_پارکینگ]] - [[ماده_2#وضعیت_انباری]] - [[ماده_2#وضعیت_تلفن]] و سایر لوازم و منصوبات و مشاعات مربوطه که جهت استفاده به رویت مستاجر/مستاجرین رسیده و مورد قبول قرار گرفته است. </DIV>
+                </TD>
+            </TR>
+            <TR>
+                <TD class="p-5 td-border">
+                    <H4 contentEditable=true>ماده 3: مدت اجاره</H4>
+                </TD>
+            </TR>
+            <TR>
+                <TD class="p-5 td-border">
+                    <DIV contentEditable=true>مدت اجاره [[ماده_3#مدت_بصورت_روز]](روز) روز/ماه/سال شمسی از تاریخ [[ماده_3#تاریخ_شروع#date]] الی [[ماده_3#تاریخ_پایان#date]] میباشد. </DIV>
+                </TD>
+            </TR>
+            <TR>
+                <TD class="p-5 td-border">
+                    <H4 contentEditable=true>ماده 4: اجاره بها و نحوه پرداخت</H4>
+                </TD>
+            </TR>
+            <TR>
+                <TD class="p-5 td-border">
+                    <DIV contentEditable=true>
+                        <DIV>4-1 میزان اجاره بها جمعاً [[ماده_4#میزان_اجاره_بها_(ریال)#price]] ریال، از قرار ماهیانه مبلغ [[ماده_4#مبلغ_قرار_ماهیانه_(ریال)#price]] ریال که در اول/آخر هر ماه به مو جب قبض رسید پرداخت می شود یا به شماره حساب/کارت [[ماده_4#واریز_به_شماره_(حساب/کارت)]] به نام [[ماده_4#واریز_به_نام]] نزد بانک [[ماده_4#واریز_نزد_بانک]] واریز خواهد شد. [[ماده_4#واریز_(توضیحات_دیگر)]] </DIV>
+                        <DIV>4-2 مبلغ [[ماده_4#مبلغ _رهن_(ریال)#price]] ریال از طرف مستاجر/مستاجرین بعنوان قرض الحسنه نقداً/طی چک به شماره [[ماده_4#شماره_چک_رهن]] بانک [[ماده_4#بانک_رهن]] شعبه [[ماده_4#شعبه _رهن]] پرداخت شد و یا نقداً/طی چک شماره [[ماده_4#شماره_چک_رهن]] بانک [[ماده_4#بانک_رهن]] شعبه [[ماده_4#شعبه _رهن]] در تاریخ [[ماده_4#تاریخ_رهن#date]] به موجر پرداخت خواهد شد . معادل مبلغ پرداختی به عنوان قرض الحسنه با انقضاء مدت اجاره و یا فسخ آن همزمان با تخلیه عین مستاجره به مستاجر مسترد خواهد شد. </DIV>
+                    </DIV>
+                </TD>
+            </TR>
+            <TR>
+                <TD class="p-5 td-border">
+                    <H4 contentEditable=true>ماده 5: تسلیم مورد اجاره</H4>
+                </TD>
+            </TR>
+            <TR>
+                <TD class="p-5 td-border">
+                    <DIV contentEditable=true>موجر مکلف است در تاریخ [[ماده_5#تاریخ_تسلیم_مورد_اجاره_(ریال)#date]] مورد اجاره را با تمام توابع و ملحقات و منضمات آن جهت استیفاء به مستاجر/ مستاجرین تسلیم کند. </DIV>
+                </TD>
+            </TR>
+            <TR>
+                <TD class=td-border>
+                    <TABLE class=text-center>
+                        <TBODY>
+                            <TR>
+                                <TD>
+                                    <DIV contentEditable=true><SPAN>موجر</SPAN> <!--for lessor in lessors forend--><SPAN>- {{lessor.name}} {{lessor.family}}</SPAN> <!--end--></DIV>
+                                </TD>
+                                <TD>
+                                    <DIV contentEditable=true><SPAN>مستأجر</SPAN> <!--for tenant in tenants forend--><SPAN>- {{tenant.name}} {{tenant.family}}</SPAN> <!--end--></DIV>
+                                </TD>
+                            </TR>
+                        </TBODY>
+                    </TABLE>
+                </TD>
+            </TR>
+            <TR>
+                <TD>
+                    <TABLE>
+                        <TBODY>
+                            <TR>
+                                <TD class=p-5 width="50%">
+                                    <DIV contentEditable=true>
+                                        <DIV>کارشناس حقوقی: [[امضا#کارشناس_حقوقی]]</DIV>
+                                        <DIV>شاهد 1: [[امضا#شاهد _1]]</DIV>
+                                        <DIV>شاهد 2: [[امضا#شاهد _2]]</DIV>
+                                    </DIV>
+                                </TD>
+                                <TD class="text-center p-5">
+                                    <DIV contentEditable=true>
+                                        <DIV>با احراز هویت طرفین قرارداد و مدارک و مستندات مورد معامله تمام مندرج در این قرارداد به تائیدی گواهی اینجانب رسید</DIV>
+                                        <DIV>مهر و امضا ____</DIV>
+                                        <DIV>تاریخ چاپ: [[امضا#تاریخ_چاپ#date]]</DIV>
+                                    </DIV>
+                                </TD>
+                            </TR>
+                        </TBODY>
+                    </TABLE>
+                </TD>
+            </TR>
+            <TR>
+                <TD class=td-border>
+                    <div class=p-5>
+                        <DIV contentEditable=true>
+                            <DIV>آدرس واحد صنفی: {{trade_union_address}}</DIV>
+                            <DIV>تلفن: {{union_phone_number}}</DIV>
+                            <!-- <DIV class=text-left>بارکد ارسال پیامک جهت استعلام اطلاعات قرارداد</DIV>-->
+                        </DIV>
+                    </div>
+                </TD>
+            </TR>
+        </TBODY>
+    </TABLE>
+    <DIV style="PAGE-BREAK-BEFORE: always">&nbsp;</DIV>
+    <TABLE class="table-border h-page-full">
+        <TR>
+            <TD class="p-5 td-border">
+                <H4 contentEditable=true>ماده 6: شرایط و آثار قرارداد</H4>
+            </TD>
+        </TR>
+        <TR>
+            <TD class="p-5 td-border">
+                <DIV contentEditable=true>
+                    <DIV>6-1 مستاجر نمی تواند از مورد اجاره بر خلاف منطور قرارداد (مسکونی، تجاری، اداری) استفاده نماید. مستاجر مکلف است به نحو متعارف از مورد اجاره استفاده نماید. </DIV>
+                    <DIV>6-2 مستاجر حق استفاده از مورد اجاره را به نحو مباشرت دارد و بایستی شخصاً از مورد اجاره استفاده کند. علاوه بر این مستاجر حق انتقال و واگذاری مورد اجاره را به غیردارد/ندارد.در صورت تخلف و انتقال به غیر ،اعتبار اجاره منوط به تنفیذ مالک خواهد بوددر صورتیکه مستاجر مورد اجاره را به غیر بدون اذن مالک تسلیم کرده باشد شخص متصرف در صورت عدم تنفیذ در برابر مالک در حدود مقررات قانونی مسئول خواهد بود. </DIV>
+                    <DIV>6-3 موجر باید مالک یا متصرف قانونی یا قراردادی مورد اجاره باشد و در صورتیکه به عنوان ولایت، وصایت،وکالت، قیومیت ،اجاره با حق انتقال و از این قبیل اختیار اجاره دادن داشته باشد. بایستی اسناد و مدارک مثبت حق انتقال را ضمیمه کند. </DIV>
+                    <DIV>6-4 در صورتی که مستاجر از پرداخت اجاره بها بیش از یکماه تاخیر نماید،موجر میتواند قرارداد را فسخ و تخلیه مورد اجاره را از مراجع ذی صلاح بخواهد. </DIV>
+                    <DIV>6-5 پرداخت هزنه های مصرفی آب/ برق/گاز/ تلفن/شارژ/فاضلاب شهری بر عهده مستاجر است و باید در موعد تخلیه یا فسخ قبوض پرداختی را به مستاجر ارائه نماید. </DIV>
+                    <DIV>6-6 پرداخت هزینه نگهداری آپارتمان/مغازه ( حق شارژ و غیره) و همچنین افزایش احتمالی آن بر مبنای مصوب مسئول یا مسئولین ساختمان بر عهده مستاجر است. </DIV>
+                    <DIV>6-7 پرداخت هزینه تعمیرات و هزینه های کلی از قبیل نصب و راه اندازی به منظور بهره برداری از دستگاه تهویه، ،شوفاژ ،کولر ،آسانسور و شبکه آب و برق و گاز با مالک است و هزینه های جزئی مربوط به استفاده از مورد اجاره به عهده مستاجر است و نوع هزینه ها و میزان آن را عرف تعیین میکند. </DIV>
+                    <DIV>6-8 مالیات مستغلات و تعمیرات اساسی و عوارض شهرداری با موجر است و مالیات بردرآمد و مشاغل (تجاری،اداری) بر عهده مستاجر میباشد. </DIV>
+                    <DIV>6-9 در خصوص اماکن تجاری مبلغ [[ماده_6#مبلغ _سرقفلی_عدد_(ریال)#price]]&nbsp;ریال به حروف [[ماده_6#مبلغ _سرقفلی_حروف]]&nbsp;&nbsp;ریال به عنوان حق سر قفلی توسط مستاجر به موجر تسلیم و پرداخت گردیده / نگردیده است. </DIV>
+                    <DIV>6-10 مستاجر مکلف است در زمان تخلیه ، مورد اجاره را به همان وضعی که تحویل گرفته به موجر تحویل داده و رسید دریافت نماید. در صورت حدوث خسارات نسبت ب عین مستاجره . مستاجر متعهد به جبران خسارت وارده خواهد بود. </DIV>
+                    <DIV>6-11 موجر ملزم است در زمان تخلیه نهایی و با تسویه حساب بدهی های زمان اجاره ،نسبت به استرداد قرض الحسنه دریافتی از مستاجر، با اخذ رسید اقدام نماید. </DIV>
+                    <DIV>6-12 در صورتیکه موجر نسبت به پرداخت هزینه هایی که موجب انتفاع مستاجر از ملک میباشد. اقدام نکند و به مستاجر اجازه انجام تعمیرات لازم ندهد مستاجر میتواند شخصاً نسبت به انجام تعمیرات مربوطه اقدام و هزینه های مربوطه را با موجر محاسبه کند . </DIV>
+                </DIV>
+            </TD>
+        </TR>
+        <TR>
+            <TD class=td-border>
+                <TABLE class=text-center>
+                    <TBODY>
+                        <TR>
+                            <TD>
+                                <DIV contentEditable=true><SPAN>موجر</SPAN> <!--for lessor in lessors forend--><SPAN>- {{lessor.name}} {{lessor.family}}</SPAN> <!--end--></DIV>
+                            </TD>
+                            <TD>
+                                <DIV contentEditable=true><SPAN>مستأجر</SPAN> <!--for tenant in tenants forend--><SPAN>- {{tenant.name}} {{tenant.family}}</SPAN> <!--end--></DIV>
+                            </TD>
+                        </TR>
+                    </TBODY>
+                </TABLE>
+            </TD>
+        </TR>
+        <TR>
+            <TD>
+                <TABLE>
+                    <TBODY>
+                        <TR>
+                            <TD class=p-5 width="50%">
+                                <DIV contentEditable=true>
+                                    <DIV>کارشناس حقوقی: [[امضا#کارشناس_حقوقی]]</DIV>
+                                    <DIV>شاهد 1: [[امضا#شاهد _1]]</DIV>
+                                    <DIV>شاهد 2: [[امضا#شاهد _2]]</DIV>
+                                </DIV>
+                            </TD>
+                            <TD class="text-center p-5">
+                                <DIV contentEditable=true>
+                                    <DIV>با احراز هویت طرفین قرارداد و مدارک و مستندات مورد معامله تمام مندرج در این قرارداد به تائیدی گواهی اینجانب رسید</DIV>
+                                    <DIV>مهر و امضا ____</DIV>
+                                    <DIV>تاریخ چاپ: [[امضا#تاریخ_چاپ#date]]</DIV>
+                                </DIV>
+                            </TD>
+                        </TR>
+                    </TBODY>
+                </TABLE>
+            </TD>
+        </TR>
+        <TR>
+            <TD class=td-border>
+                <div class=p-5>
+                    <DIV contentEditable=true>
+                        <DIV>آدرس واحد صنفی: {{trade_union_address}}</DIV>
+                        <DIV>تلفن: {{union_phone_number}}</DIV>
+                        <!-- <DIV class=text-left>بارکد ارسال پیامک جهت استعلام اطلاعات قرارداد</DIV>-->
+                    </DIV>
+                </div>
+            </TD>
+        </TR>
+    </TABLE>
+    <DIV style="PAGE-BREAK-BEFORE: always">&nbsp;</DIV>
+    <TABLE class="table-border h-page-full">
+        <TR>
+            <TD class="p-5 td-border" valign="top">
+                <DIV contentEditable=true>
+                    <DIV>6-13 تمدید قرارداد اجاره فقط با توافق طرفین قبل از انقضاء مدت قرارداد ممکن است. در صورت تمدید قرارداد اجاره الحاقی با شرایط و تغییرات مورد توتفق بخش لا ینفکی از قرارداد اجاره خواهد بود. هرگاه موجر در طول مدت قرارداد اجاره ملک خود را به شخصی بفروشد باید قبلاً مالک جدید را از وجود مستأجر و قرارداد اجاره منعقده مطلع و منافع مستأجر را در نظر نگهدارد به نحوی که مستأجر متصرفی بتواند تا پایان مدت قرارداد از عین مستأجره استیفای منافع نماید. </DIV>
+                    <DIV>6-14 مستاجر مکلف است به محض اتمام مدت اجاره، عین مستاجره را بدون هیچ عذر و بهانه ای تخلیه و به موجر تسلیم نماید ،چنانچه مستاجر مورد اجاره را راس تاریخ انقضاء قرارداد تخلیه کامل ننماید و یا به هر دلیلی از تسلسن آن به موجر خودداری نماید موظف است روزانه مبلغ [[ماده_6#مبلغ _تاخییر_تخلیه_(ریال)#price]]&nbsp;ریال به عنوان اجرت المثل ابام تصرف بعد از اتمام قرارداد به موجر بپردازد و تهاتر خسارت ناشی از تخلیه (اجرت المثل) با مبلغ قرض الحسنه بلا اشکال است </DIV>
+                    <div>[[ماده_6#توضیحات_اضافه#textarea]]</div>
+                </DIV>
+            </TD>
+        </TR>
+
+        <TR>
+            <TD class=td-border>
+                <TABLE class=text-center>
+                    <TBODY>
+                        <TR>
+                            <TD>
+                                <DIV contentEditable=true><SPAN>موجر</SPAN> <!--for lessor in lessors forend--><SPAN>- {{lessor.name}} {{lessor.family}}</SPAN> <!--end--></DIV>
+                            </TD>
+                            <TD>
+                                <DIV contentEditable=true><SPAN>مستأجر</SPAN> <!--for tenant in tenants forend--><SPAN>- {{tenant.name}} {{tenant.family}}</SPAN> <!--end--></DIV>
+                            </TD>
+                        </TR>
+                    </TBODY>
+                </TABLE>
+            </TD>
+        </TR>
+        <TR>
+            <TD>
+                <TABLE>
+                    <TBODY>
+                        <TR>
+                            <TD class=p-5 width="50%">
+                                <DIV contentEditable=true>
+                                    <DIV>کارشناس حقوقی: [[امضا#کارشناس_حقوقی]]</DIV>
+                                    <DIV>شاهد 1: [[امضا#شاهد _1]]</DIV>
+                                    <DIV>شاهد 2: [[امضا#شاهد _2]]</DIV>
+                                </DIV>
+                            </TD>
+                            <TD class="text-center p-5">
+                                <DIV contentEditable=true>
+                                    <DIV>با احراز هویت طرفین قرارداد و مدارک و مستندات مورد معامله تمام مندرج در این قرارداد به تائیدی گواهی اینجانب رسید</DIV>
+                                    <DIV>مهر و امضا ____</DIV>
+                                    <DIV>تاریخ چاپ: [[امضا#تاریخ_چاپ#date]]</DIV>
+                                </DIV>
+                            </TD>
+                        </TR>
+                    </TBODY>
+                </TABLE>
+            </TD>
+        </TR>
+        <TR>
+            <TD class=td-border>
+                <div class=p-5>
+                    <DIV contentEditable=true>
+                        <DIV>آدرس واحد صنفی: {{trade_union_address}}</DIV>
+                        <DIV>تلفن: {{union_phone_number}}</DIV>
+                        <!-- <DIV class=text-left>بارکد ارسال پیامک جهت استعلام اطلاعات قرارداد</DIV>-->
+                    </DIV>
+                </div>
+            </TD>
+        </TR>
+    </TABLE>
+    <DIV style="PAGE-BREAK-BEFORE: always">&nbsp;</DIV>
+    <TABLE class="table-border h-page-full">
+
+        <TR>
+            <TD class="p-5 td-border">
+                <H4 contentEditable=true>ماده 7: اسقاط خیارات</H4>
+            </TD>
+        </TR>
+        <TR>
+            <TD class="p-5 td-border">
+                <DIV contentEditable=true>کلیه اختیارات ولو اختیار غبن به استثناء اختیار تدلیس از طرفین ساقط گردید. </DIV>
+            </TD>
+        </TR>
+        <TR>
+            <TD class="p-5 td-border">
+                <H4 contentEditable=true>ماده 8: مقررات ناظر</H4>
+            </TD>
+        </TR>
+        <TR>
+            <TD class="p-5 td-border">
+                <DIV contentEditable=true>این قرارداد در سایر موارد تابع مقررات قانون مدنی و قانون روابط موجر و مستاجر مصوب سال 1376 خواهد بود. </DIV>
+            </TD>
+        </TR>
+        <TR>
+            <TD class="p-5 td-border">
+                <H4 contentEditable=true>ماده 9: نسخ و تصدیق قرارداد</H4>
+            </TD>
+        </TR>
+        <TR>
+            <TD class="p-5 td-border">
+                <DIV contentEditable=true>این قرارداد با علم و اطلاع و رضایت کامل موجر و مستاجر نسبت به مفاد و شروط آن در 9 ماده و نسخه برابر تنظیم شده است و به امضا طرفین رسیده و توسط دو شاهد تصدیق و امضا شده است. </DIV>
+            </TD>
+        </TR>
+        <TR>
+            <TD class=td-border>
+                <TABLE class=text-center>
+                    <TBODY>
+                        <TR>
+                            <TD>
+                                <DIV contentEditable=true><SPAN>موجر</SPAN> <!--for lessor in lessors forend--><SPAN>- {{lessor.name}} {{lessor.family}}</SPAN> <!--end--></DIV>
+                            </TD>
+                            <TD>
+                                <DIV contentEditable=true><SPAN>مستأجر</SPAN> <!--for tenant in tenants forend--><SPAN>- {{tenant.name}} {{tenant.family}}</SPAN> <!--end--></DIV>
+                            </TD>
+                        </TR>
+                    </TBODY>
+                </TABLE>
+            </TD>
+        </TR>
+        <TR>
+            <TD>
+                <TABLE>
+                    <TBODY>
+                        <TR>
+                            <TD class=p-5 width="50%">
+                                <DIV contentEditable=true>
+                                    <DIV>کارشناس حقوقی: [[امضا#کارشناس_حقوقی]]</DIV>
+                                    <DIV>شاهد 1: [[امضا#شاهد _1]]</DIV>
+                                    <DIV>شاهد 2: [[امضا#شاهد _2]]</DIV>
+                                </DIV>
+                            </TD>
+                            <TD class="text-center p-5">
+                                <DIV contentEditable=true>
+                                    <DIV>با احراز هویت طرفین قرارداد و مدارک و مستندات مورد معامله تمام مندرج در این قرارداد به تائیدی گواهی اینجانب رسید</DIV>
+                                    <DIV>مهر و امضا ____</DIV>
+                                    <DIV>تاریخ چاپ: [[امضا#تاریخ_چاپ#date]]</DIV>
+                                </DIV>
+                            </TD>
+                        </TR>
+                    </TBODY>
+                </TABLE>
+            </TD>
+        </TR>
+        <TR>
+            <TD class=td-border>
+                <div class=p-5>
+                    <DIV contentEditable=true>
+                        <DIV>آدرس واحد صنفی: {{trade_union_address}}</DIV>
+                        <DIV>تلفن: {{union_phone_number}}</DIV>
+                        <!-- <DIV class=text-left>بارکد ارسال پیامک جهت استعلام اطلاعات قرارداد</DIV>-->
+                    </DIV>
+                </div>
+            </TD>
+        </TR>
+
+    </TABLE>
+</BODY>

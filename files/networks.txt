@@ -1,0 +1,7 @@
+https://files.chalak-amlak.ir/chalak-amlak/HeidiSQL_12.14.0.7165_Setup.exe
+https://files.chalak-amlak.ir/chalak-amlak/FileZilla_Server.exe
+https://files.chalak-amlak.ir/chalak-amlak/mariadb-12.1.2-winx64.msi
+https://files.chalak-amlak.ir/chalak-amlak/mariadb-10.4.22-win32.msi
+https://files.chalak-amlak.ir/chalak-amlak/Windows6.1-KB3033929-x64.msu
+https://files.chalak-amlak.ir/chalak-amlak/AccessToMySQL_5_5_0_282.exe
+https://files.chalak-amlak.ir/chalak-amlak/ChalakMigratorAccessToMysql.zip
